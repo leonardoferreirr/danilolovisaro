@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Galeria de mídia | Prof. Dr. Danilo Lovisaro do Nascimento</title>
+<meta name="description" content="Eventos, conferências, podcasts, lançamentos de livros e premiações do Prof. Dr. Danilo Lovisaro do Nascimento." />
+<meta name="theme-color" content="#0F2A47" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Galeria de mídia | Prof. Dr. Danilo Lovisaro do Nascimento" />
+<meta property="og:description" content="Eventos, conferências, podcasts, lançamentos de livros e premiações do Prof. Dr. Danilo Lovisaro do Nascimento." />
+<meta property="og:locale" content="pt_BR" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/lora-600.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-400-latin.woff2" crossorigin />
+<style>
+/* ============================================================
+   PROF. DR. DANILO LOVISARO DO NASCIMENTO
+   Site institucional e acadêmico
+   ============================================================ */
+
+/* ---------- FONTES ---------- */
+@font-face{font-family:'Lora';font-style:normal;font-weight:400;font-display:optional;src:url('assets/fonts/lora-400.woff2') format('woff2')}
+@font-face{font-family:'Lora';font-style:normal;font-weight:500;font-display:optional;src:url('assets/fonts/lora-500.woff2') format('woff2')}
+@font-face{font-family:'Lora';font-style:normal;font-weight:600;font-display:optional;src:url('assets/fonts/lora-600.woff2') format('woff2')}
+@font-face{font-family:'Lora';font-style:normal;font-weight:700;font-display:optional;src:url('assets/fonts/lora-700.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:optional;src:url('assets/fonts/inter-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:optional;src:url('assets/fonts/inter-400-latin-ext.woff2') format('woff2');unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:optional;src:url('assets/fonts/inter-500-latin.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:optional;src:url('assets/fonts/inter-500-latin-ext.woff2') format('woff2');unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:optional;src:url('assets/fonts/inter-600-latin.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:optional;src:url('assets/fonts/inter-600-latin-ext.woff2') format('woff2');unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF}
+
+/* ---------- TOKENS ---------- */
+:root{
+  --navy:#0F2A47;
+  --navy-deep:#0A1D33;
+  --navy-mid:#1D4C7C;
+  --navy-soft:#2E6BA8;
+  --gold:#B08D4F;
+
+  --paper:#FFFFFF;
+  --paper-2:#F4F6F9;
+  --paper-3:#E9EDF3;
+  --ink:#152436;
+  --ink-soft:#546274;
+  --line:rgba(15,42,71,.12);
+  --line-light:rgba(255,255,255,.16);
+
+  --font-display:"Lora", Georgia, serif;
+  --font-body:"Inter", system-ui, -apple-system, sans-serif;
+  --t-hero:clamp(2rem, 4vw, 3.4rem);
+  --t-h2:clamp(1.7rem, 3.2vw, 2.6rem);
+  --t-h3:clamp(1.1rem, 1.5vw, 1.35rem);
+  --t-body:clamp(1rem, 1.05vw, 1.06rem);
+
+  --section-py:clamp(64px, 9vh, 116px);
+  --shell:1200px;
+  --gutter:clamp(20px, 5vw, 56px);
+  --radius:10px;
+  --radius-lg:16px;
+
+  --ease-out:cubic-bezier(.2,.8,.25,1);
+  --ease-inout:cubic-bezier(.76,0,.24,1);
+}
+
+/* ---------- RESET ---------- */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:auto}
+body{font-family:var(--font-body);background:var(--paper);color:var(--ink);font-size:var(--t-body);line-height:1.7;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:600;line-height:1.2;letter-spacing:-.01em}
+::selection{background:var(--navy);color:#fff}
+:focus-visible{outline:2px solid var(--navy-soft);outline-offset:3px}
+
+.shell{width:100%;max-width:var(--shell);margin-inline:auto;padding-inline:var(--gutter)}
+.section{padding-block:var(--section-py);position:relative}
+.section--tint{background:var(--paper-2)}
+.section--navy{background:var(--navy);color:#EAF0F7}
+.section--navy h2,.section--navy h3{color:#fff}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+.h-display{font-size:var(--t-h2);max-width:22ch;text-wrap:balance}
+.lead{color:var(--ink-soft);max-width:62ch;margin-top:1rem}
+.section--navy .lead{color:#B9C8D9}
+.rule{width:56px;height:3px;background:var(--gold);margin-bottom:1.4rem}
+
+/* ---------- REVEAL ---------- */
+.js [data-reveal]{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease-out),transform .8s var(--ease-out)}
+.js [data-reveal].is-in{opacity:1;transform:none}
+.js [data-reveal][data-d="1"]{transition-delay:.08s}
+.js [data-reveal][data-d="2"]{transition-delay:.16s}
+.js [data-reveal][data-d="3"]{transition-delay:.24s}
+
+/* ---------- BOTÕES ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;height:52px;padding-inline:1.6rem;border-radius:var(--radius);font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .3s var(--ease-out),background .3s var(--ease-out),box-shadow .3s var(--ease-out),border-color .3s var(--ease-out);text-align:center}
+.btn--solid{background:var(--navy);color:#fff}
+.btn--solid:hover{background:var(--navy-mid);transform:translateY(-2px);box-shadow:0 14px 30px -14px rgba(15,42,71,.6)}
+.btn--ghost{border-color:var(--line);color:var(--navy);background:transparent}
+.btn--ghost:hover{border-color:var(--navy);transform:translateY(-2px)}
+.section--navy .btn--ghost,.hero .btn--ghost,.pagehead .btn--ghost,.strip .btn--ghost{border-color:var(--line-light);color:#fff;background:transparent}
+.section--navy .btn--ghost:hover,.hero .btn--ghost:hover,.pagehead .btn--ghost:hover,.strip .btn--ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn--light{background:#fff;color:var(--navy)}
+.btn--light:hover{transform:translateY(-2px);box-shadow:0 14px 30px -14px rgba(0,0,0,.5)}
+.btn--sm{height:42px;padding-inline:1.1rem;font-size:.87rem}
+@media (hover:none){.btn:hover{transform:none}}
+
+/* ---------- HEADER ---------- */
+.header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(12px) saturate(1.3);-webkit-backdrop-filter:blur(12px) saturate(1.3);border-bottom:1px solid var(--line)}
+.header__inner{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;height:76px}
+.header__brand{display:flex;align-items:center;gap:.7rem;min-width:0}
+.header__brand img{height:44px;width:auto;flex:0 0 auto}
+.header__name{display:grid;line-height:1.15;min-width:0}
+.header__name strong{font-family:var(--font-display);font-size:.98rem;font-weight:600;color:var(--navy);white-space:nowrap}
+.header__name span{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);white-space:nowrap}
+.header__nav{display:flex;align-items:center;gap:1.35rem}
+.header__nav a{font-size:.9rem;font-weight:500;color:var(--ink-soft);position:relative;transition:color .25s var(--ease-out);white-space:nowrap}
+.header__nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease-out)}
+.header__nav a:hover{color:var(--navy)}
+.header__nav a[aria-current="page"]{color:var(--navy);font-weight:600}
+.header__nav a[aria-current="page"]::after{transform:scaleX(1)}
+.header__burger{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:8px;background:transparent;cursor:pointer;place-items:center}
+.header__burger span{display:block;width:18px;height:1.6px;background:var(--navy);position:relative;transition:background .2s}
+.header__burger span::before,.header__burger span::after{content:"";position:absolute;left:0;width:18px;height:1.6px;background:var(--navy);transition:transform .3s var(--ease-out)}
+.header__burger span::before{top:-6px}
+.header__burger span::after{top:6px}
+.header.is-open .header__burger span{background:transparent}
+.header.is-open .header__burger span::before{transform:translateY(6px) rotate(45deg)}
+.header.is-open .header__burger span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- HERO HOME ---------- */
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(900px 520px at 78% 18%, rgba(46,107,168,.32), transparent 62%),
+  linear-gradient(180deg, var(--navy) 0%, var(--navy-deep) 100%);
+  pointer-events:none}
+.hero__inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,4.5vw,4.2rem);align-items:center;padding-block:clamp(56px,8vh,96px)}
+.hero__eyebrow{display:flex;align-items:center;gap:.7rem;margin-bottom:1.2rem}
+.hero__eyebrow img{height:64px;width:auto;opacity:.95}
+.hero h1{font-size:var(--t-hero);color:#fff;max-width:20ch;font-weight:600;text-wrap:balance}
+.hero__sub{margin-top:1.2rem;color:#C3D2E2;max-width:48ch;font-size:clamp(1rem,1.2vw,1.12rem)}
+.hero__cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.9rem}
+.hero__figure{position:relative}
+.hero__figure img{width:100%;border-radius:var(--radius-lg);box-shadow:0 40px 80px -40px rgba(0,0,0,.75);border:1px solid var(--line-light)}
+.hero__figure::after{content:"";position:absolute;inset:auto -14px -14px auto;width:62%;height:64%;border:1px solid var(--gold);border-radius:var(--radius-lg);z-index:-1;opacity:.5}
+
+/* ---------- PAGE HEADER (internas) ---------- */
+.pagehead{background:var(--navy);color:#fff;padding-block:clamp(52px,7vh,84px);position:relative;overflow:hidden}
+.pagehead::before{content:"";position:absolute;inset:0;background:radial-gradient(760px 420px at 82% 12%, rgba(46,107,168,.3), transparent 62%);pointer-events:none}
+.pagehead__inner{position:relative;z-index:2}
+.pagehead h1{font-size:clamp(1.9rem,3.4vw,2.9rem);color:#fff;max-width:20ch}
+.pagehead p{color:#B9C8D9;max-width:60ch;margin-top:.9rem}
+.pagehead .rule{background:var(--gold)}
+.breadcrumb{font-size:.8rem;color:#8FA6BF;margin-bottom:1rem}
+.breadcrumb a:hover{color:#fff}
+
+/* ---------- CARDS DE PUBLICAÇÃO ---------- */
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2vw,1.6rem)}
+.post{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .35s var(--ease-out),box-shadow .35s var(--ease-out),border-color .35s var(--ease-out)}
+.post:hover{transform:translateY(-4px);box-shadow:0 26px 50px -30px rgba(15,42,71,.4);border-color:var(--navy-soft)}
+.post__media{aspect-ratio:16/9;overflow:hidden;background:var(--paper-3)}
+.post__media img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease-out)}
+.post:hover .post__media img{transform:scale(1.05)}
+.post__body{padding:1.3rem 1.3rem 1.5rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.post__meta{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;font-size:.76rem;color:var(--ink-soft)}
+.post__cat{color:var(--navy-mid);font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-size:.72rem}
+.post__dot{color:var(--line)}
+.post h3{font-size:var(--t-h3);line-height:1.35}
+.post p{font-size:.92rem;color:var(--ink-soft);flex:1}
+.post__more{font-size:.86rem;font-weight:600;color:var(--navy-mid);margin-top:.3rem}
+.post:hover .post__more{color:var(--navy)}
+
+/* ---------- LISTA DE PUBLICAÇÕES (página) ---------- */
+.postlist{display:grid;gap:1.1rem}
+.postrow{display:grid;grid-template-columns:230px 1fr;gap:1.5rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .35s var(--ease-out),box-shadow .35s var(--ease-out)}
+.postrow:hover{transform:translateY(-3px);box-shadow:0 24px 46px -30px rgba(15,42,71,.35)}
+.postrow__media{aspect-ratio:4/3;overflow:hidden;background:var(--paper-3)}
+.postrow__media img{width:100%;height:100%;object-fit:cover}
+.postrow__body{padding:1.3rem 1.4rem 1.3rem 0;display:grid;gap:.5rem;align-content:center}
+.postrow__title{font-size:var(--t-h3);line-height:1.35}
+
+/* ---------- BIOGRAFIA ---------- */
+.bio{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2rem,4.5vw,4rem);align-items:start}
+.bio__figure{position:sticky;top:104px}
+.bio__figure img{width:100%;border-radius:var(--radius-lg);border:1px solid var(--line)}
+.bio__caption{font-size:.82rem;color:var(--ink-soft);margin-top:.8rem;line-height:1.55}
+.prose h2{font-size:clamp(1.35rem,2.2vw,1.8rem);margin-top:2.4rem;margin-bottom:.8rem}
+.prose h2:first-child{margin-top:0}
+.prose h3{font-size:var(--t-h3);margin-top:1.7rem;margin-bottom:.5rem}
+.prose p{margin-bottom:1.05rem;color:var(--ink-soft)}
+.prose strong{color:var(--ink);font-weight:600}
+.prose ul{display:grid;gap:.6rem;margin-bottom:1.2rem}
+.prose ul li{display:flex;gap:.7rem;color:var(--ink-soft)}
+.prose ul li::before{content:"";flex:0 0 auto;width:7px;height:7px;margin-top:.65rem;border-radius:50%;background:var(--gold)}
+
+/* ---------- TIMELINE ---------- */
+.timeline{display:grid;gap:0;margin-top:1.4rem}
+.tl{display:grid;grid-template-columns:118px 1fr;gap:1.4rem;padding-block:1.2rem;border-top:1px solid var(--line)}
+.tl:last-child{border-bottom:1px solid var(--line)}
+.tl__when{font-family:var(--font-display);font-weight:600;color:var(--navy-mid);font-size:.95rem;padding-top:.1rem}
+.tl__what h3{font-size:1.02rem;margin-bottom:.2rem}
+.tl__what p{font-size:.92rem;color:var(--ink-soft)}
+
+/* ---------- BIBLIOTECA ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;padding:.48rem 1rem;font-size:.85rem;font-weight:500;cursor:pointer;transition:.28s var(--ease-out)}
+.chip:hover{border-color:var(--navy-soft);color:var(--navy)}
+.chip.is-active{background:var(--navy);border-color:var(--navy);color:#fff}
+.files{display:grid;gap:.8rem}
+.file{display:grid;grid-template-columns:52px 1fr auto;gap:1.1rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;transition:transform .3s var(--ease-out),box-shadow .3s var(--ease-out),border-color .3s var(--ease-out)}
+.file:hover{transform:translateY(-2px);box-shadow:0 18px 36px -24px rgba(15,42,71,.35);border-color:var(--navy-soft)}
+.file__ico{width:52px;height:52px;border-radius:9px;display:grid;place-items:center;background:var(--paper-2);border:1px solid var(--line);color:var(--navy-mid);font-size:.68rem;font-weight:700;letter-spacing:.04em}
+.file__ico[data-type="PDF"]{color:#A6303B}
+.file__ico[data-type="PPT"]{color:#B4622A}
+.file__ico[data-type="DOC"]{color:#1D4C7C}
+.file__info h3,.file__title{font-size:1rem;margin-bottom:.15rem;font-family:var(--font-display);font-weight:600;line-height:1.3}
+.file__info p{font-size:.85rem;color:var(--ink-soft)}
+.file__meta{font-size:.78rem;color:var(--ink-soft);text-align:right;display:grid;gap:.4rem;justify-items:end}
+.file.is-hidden{display:none}
+
+/* ---------- GALERIA ---------- */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(.8rem,1.6vw,1.2rem)}
+.gitem{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;background:var(--paper-3);border:1px solid var(--line);display:block}
+.gitem img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease-out)}
+.gitem:hover img{transform:scale(1.06)}
+.gitem__cap{position:absolute;inset:auto 0 0 0;padding:1.6rem 1rem .9rem;background:linear-gradient(0deg,rgba(10,29,51,.92),transparent);color:#fff;display:grid;gap:.15rem}
+.gitem__cap span{font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:#9FB8D2}
+.gitem__cap strong{font-family:var(--font-display);font-size:.98rem;font-weight:600;line-height:1.3}
+.gitem--placeholder{display:grid;place-items:center;color:var(--ink-soft);font-size:.85rem;text-align:center;padding:1.5rem;background:var(--paper-2)}
+
+/* ---------- PRODUÇÃO CIENTÍFICA ---------- */
+.prod{display:grid;gap:.9rem}
+.proditem{background:#fff;border:1px solid var(--line);border-left:3px solid var(--navy-mid);border-radius:var(--radius);padding:1.2rem 1.4rem;transition:transform .3s var(--ease-out),box-shadow .3s var(--ease-out)}
+.proditem:hover,.prodit:hover,.proditem:hover{transform:translateY(-2px);box-shadow:0 18px 36px -26px rgba(15,42,71,.35)}
+.proditem h3,.prod__title{font-size:1.02rem;margin-bottom:.3rem;line-height:1.4}
+.proditem p{font-size:.88rem;color:var(--ink-soft)}
+.prodmeta{font-size:.78rem;color:var(--navy-mid);font-weight:600;letter-spacing:.03em;text-transform:uppercase;margin-bottom:.35rem}
+.lattes{display:grid;grid-template-columns:auto 1fr auto;gap:1.3rem;align-items:center;background:var(--navy);color:#fff;border-radius:var(--radius-lg);padding:clamp(1.5rem,2.6vw,2.1rem)}
+.lattes__ico{width:56px;height:56px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.1);border:1px solid var(--line-light)}
+.lattes h2,.lattes h3{color:#fff;font-size:1.15rem;margin-bottom:.2rem}
+.lattes p{color:#B9C8D9;font-size:.9rem;max-width:52ch}
+
+/* ---------- CONTATO ---------- */
+.contact{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(2rem,4.5vw,4rem);align-items:start}
+.contact__info{display:grid;gap:1.3rem}
+.cinfo{display:grid;grid-template-columns:44px 1fr;gap:1rem;align-items:start}
+.cinfo__ico{width:44px;height:44px;border-radius:10px;display:grid;place-items:center;background:var(--paper-2);border:1px solid var(--line);color:var(--navy-mid)}
+.cinfo h3{font-size:.95rem;margin-bottom:.15rem}
+.cinfo p,.cinfo a{font-size:.92rem;color:var(--ink-soft)}
+.cinfo a:hover{color:var(--navy)}
+.form{background:#fff;border:1px solid var(--line);border-radius:var(--radius-lg);padding:clamp(1.5rem,2.6vw,2.1rem);display:grid;gap:.9rem;box-shadow:0 24px 60px -44px rgba(15,42,71,.5)}
+.field{display:grid;gap:.35rem}
+.field label{font-size:.84rem;font-weight:600;color:var(--ink)}
+.field input,.field select,.field textarea{width:100%;padding:.8rem .9rem;background:var(--paper-2);border:1px solid var(--line);border-radius:8px;font-size:.95rem;transition:border-color .25s var(--ease-out),background .25s}
+.field textarea{min-height:140px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--navy-soft);background:#fff;outline:none}
+.form .btn{width:100%;margin-top:.3rem}
+.form small{font-size:.78rem;color:var(--ink-soft);text-align:center;line-height:1.5}
+
+/* ---------- CTA FAIXA ---------- */
+.strip{background:var(--navy-deep);color:#fff;padding-block:clamp(48px,6.5vh,80px)}
+.strip__inner{display:grid;justify-items:center;text-align:center;gap:1.1rem}
+.strip h2{color:#fff;max-width:22ch}
+.strip p{color:#B9C8D9;max-width:56ch}
+
+/* ---------- FOOTER ---------- */
+.footer{background:var(--navy-deep);color:#B9C8D9;padding-block:clamp(48px,6vh,72px) 1.8rem;border-top:1px solid rgba(255,255,255,.08)}
+.footer__inner{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:clamp(1.8rem,3.4vw,3rem)}
+.footer__brand img{height:72px;width:auto;margin-bottom:1rem}
+.footer p,.footer li,.footer a{font-size:.88rem;line-height:1.75}
+.footer a:hover{color:#fff}
+
+.footer h2,.footer h3{font-family:var(--font-body);font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:#fff;margin-bottom:.85rem;font-weight:600}
+.footer__col ul{display:grid;gap:.3rem}
+.footer__bottom{margin-top:clamp(2rem,3.5vw,2.8rem);padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.08);display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:space-between;font-size:.8rem;color:#8FA6BF}
+
+/* ---------- RESPONSIVO ---------- */
+@media (max-width:1000px){
+  .header__nav{display:none}
+  .header__burger{display:grid}
+  .header.is-open .header__nav{display:flex;position:absolute;top:76px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:.1rem;padding:1rem var(--gutter) 1.5rem;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 20px 40px -30px rgba(15,42,71,.5)}
+  .header.is-open .header__nav a{padding:.65rem 0;font-size:1rem;width:100%}
+  .hero__inner{grid-template-columns:1fr;gap:2.2rem}
+  .hero__figure{order:-1;max-width:520px}
+  .bio,.contact{grid-template-columns:1fr}
+  .bio__figure{position:static;max-width:420px}
+  .posts,.gallery{grid-template-columns:repeat(2,1fr)}
+  .footer__inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:720px){
+  .postrow{grid-template-columns:1fr}
+  .postrow__media{aspect-ratio:16/9}
+  .postrow__body{padding:0 1.2rem 1.3rem}
+  .tl{grid-template-columns:1fr;gap:.35rem}
+  .file{grid-template-columns:44px 1fr;gap:.9rem}
+  .file__meta{grid-column:1 / -1;text-align:left;justify-items:start;flex-direction:row;display:flex;gap:.9rem}
+  .lattes{grid-template-columns:1fr;text-align:left}
+}
+@media (max-width:560px){
+  .posts,.gallery{grid-template-columns:1fr}
+  .footer__inner{grid-template-columns:1fr}
+  .btn{width:100%}
+  .hero__cta .btn{width:100%}
+  .header__name span{display:none}
+}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms!important;transition-duration:.001ms!important}
+  .js [data-reveal]{opacity:1!important;transform:none!important}
+}
+
+</style>
+<script>(function(){var d=document.documentElement;d.classList.add('js');window.__dlReady=false;
+setTimeout(function(){if(!window.__dlReady)d.classList.remove('js');},3000);})();</script>
+</head>
+<body>
+<header class="header">
+  <div class="shell header__inner">
+    <a class="header__brand" href="index.html" aria-label="Prof. Dr. Danilo Lovisaro, ir para a página inicial">
+      <img src="assets/img/selo-azul.webp" alt="" width="120" height="123" />
+      <span class="header__name">
+        <strong>Prof. Dr. Danilo Lovisaro</strong>
+        <span>Direito e Academia</span>
+      </span>
+    </a>
+    <nav class="header__nav" aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a href="biografia.html">Biografia</a>
+      <a href="producao-cientifica.html">Produção científica</a>
+      <a href="biblioteca.html">Biblioteca</a>
+      <a href="publicacoes.html">Publicações</a>
+      <a href="galeria.html" aria-current="page">Galeria</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+    <button class="header__burger" type="button" aria-label="Abrir menu" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+<main>
+<section class="pagehead">
+  <div class="shell pagehead__inner">
+    <nav class="breadcrumb" aria-label="Você está em"><a href="index.html">Início</a> / Galeria</nav>
+    <div class="rule"></div>
+    <h1>Galeria de mídia</h1>
+    <p>Registro das participações em eventos, conferências, entrevistas, podcasts, lançamentos de livros e premiações.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="shell">
+    <div class="rule" data-reveal></div>
+    <h2 class="h-display" data-reveal>Registros e participações</h2>
+    <p class="lead" data-reveal data-d="1" style="margin-bottom:clamp(1.6rem,2.8vw,2.2rem)">Momentos em eventos, sessões e atividades acadêmicas.</p>
+    <div class="gallery">
+      <a class="gitem" href="#" data-reveal>
+        <img src="assets/img/palestra.webp" alt="Participação em seminário jurídico" loading="lazy" decoding="async" width="1200" height="900" />
+        <span class="gitem__cap"><span>Conferência</span><strong>Participação em seminário jurídico</strong></span>
+      </a>
+      <a class="gitem" href="#" data-reveal>
+        <img src="assets/img/institucional.webp" alt="Sessão em atividade institucional" loading="lazy" decoding="async" width="1200" height="900" />
+        <span class="gitem__cap"><span>Institucional</span><strong>Sessão em atividade institucional</strong></span>
+      </a>
+      <a class="gitem" href="#" data-reveal>
+        <img src="assets/img/retrato-toga.webp" alt="Atuação em sessão de julgamento" loading="lazy" decoding="async" width="1200" height="900" />
+        <span class="gitem__cap"><span>Registro</span><strong>Atuação em sessão de julgamento</strong></span>
+      </a>
+      <div class="gitem gitem--placeholder" data-reveal><span>Novos registros de eventos, podcasts e premiações serão publicados aqui.</span></div>
+      <div class="gitem gitem--placeholder" data-reveal><span>Espaço reservado para lançamentos de livros e solenidades.</span></div>
+      <div class="gitem gitem--placeholder" data-reveal><span>Espaço reservado para entrevistas e participações na imprensa.</span></div>
+    </div>
+    <p class="lead" style="margin-top:1.8rem;font-size:.88rem">A galeria é atualizada conforme novas participações e eventos acontecem.</p>
+  </div>
+</section>
+
+</main>
+<footer class="footer">
+  <div class="shell">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <img src="assets/img/selo.webp" alt="Prof. Dr. Danilo Lovisaro do Nascimento" width="220" height="226" loading="lazy" />
+        <p>Professor universitário de Direito, pesquisador e conferencista. Produção acadêmica, materiais de estudo e reflexões sobre as ciências jurídicas.</p>
+      </div>
+      <div class="footer__col">
+        <h2>Navegação</h2>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="biografia.html">Biografia</a></li>
+          <li><a href="producao-cientifica.html">Produção científica</a></li>
+          <li><a href="biblioteca.html">Biblioteca</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2>Mais</h2>
+        <ul>
+          <li><a href="publicacoes.html">Publicações</a></li>
+          <li><a href="galeria.html">Galeria de mídia</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>Prof. Dr. Danilo Lovisaro do Nascimento</span>
+      <span>&copy; <span data-year>2026</span> Todos os direitos reservados</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js?v=1" defer></script>
+</body>
+</html>
